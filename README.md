@@ -1,4 +1,4 @@
-# Silvia-Juliana-Mancilla
+# SilviaJ-Mancilla
 # 💫 About Me:
 Soy un entusiasta del aprendizaje continuo, movido por la curiosidad de entender cómo funcionan las cosas, desde la lógica de una base de datos hasta la estructura de una canción. Actualmente, me desempeño como programador junior en aprendizaje, donde disfruto enfrentando desafíos técnicos y convirtiendo ideas en soluciones digitales funcionales.<br>Mi enfoque no se limita solo al código; creo firmemente en el poder de la comunicación visual y el diseño, utilizando herramientas creativas para que la tecnología sea más accesible y clara. Además, mi formación en técnica vocal y música me ha brindado una disciplina y una sensibilidad especial que aplico en cada proyecto: la búsqueda constante de la armonía entre la técnica y la creatividad.<br><br>Mis pilares actuales:<br><br>💻 Desarrollo de sistemas de información y gestión.<br><br>🎨 Creación de contenido digital y recursos visuales educativos.<br><br>🎵 Exploración artística a través del canto y la composición.<br><br>🌍 Mejora constante de mis habilidades en inglés para conectar con el mundo."
 
